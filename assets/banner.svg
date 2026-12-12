@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Sales Order Management Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148, 163, 184, 0.06)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bg-grad)" />
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Background Elements (Order Flow Lines & Pulses) -->
+  <g opacity="0.35">
+    <path d="M 60 240 Q 250 180, 440 230 T 820 210 T 1140 245" fill="none" stroke="url(#accent-grad)" stroke-width="2" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" from="140" to="0" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M 80 60 Q 320 90, 560 50 T 1080 75" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="140" dur="8s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Animated Nodes -->
+    <circle cx="180" cy="215" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="580" cy="222" r="5" fill="#818cf8">
+      <animate attributeName="r" values="4;8;4" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="960" cy="225" r="5" fill="#c084fc">
+      <animate attributeName="r" values="4;7;4" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Subtle Floating Pills (Edges only, never overlapping foreground text) -->
+  <g opacity="0.22">
+    <rect x="45" y="32" width="110" height="24" rx="12" fill="#38bdf8">
+      <animate attributeName="y" values="32;26;32" dur="5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1030" y="38" width="125" height="24" rx="12" fill="#818cf8">
+      <animate attributeName="y" values="38;44;38" dur="6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="980" y="242" width="160" height="22" rx="11" fill="#c084fc">
+      <animate attributeName="y" values="242;236;242" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Protected by solid backdrop pill/card) -->
+  <g>
+    <rect x="140" y="72" width="920" height="156" rx="16" fill="rgba(15, 23, 42, 0.78)" stroke="rgba(129, 140, 248, 0.35)" stroke-width="1.5" />
+    <text x="600" y="136" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Sales Order Management
+    </text>
+    <rect x="440" y="152" width="320" height="3" rx="1.5" fill="url(#accent-grad)" />
+    <text x="600" y="186" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms &amp; Open-Source OMS Projects
+    </text>
+  </g>
+</svg>
