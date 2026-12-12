@@ -53,72 +53,72 @@ The sector is **fragmented (low concentration)**—while legacy enterprise suite
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted descending by GitHub star count:
+Sorted descending by GitHub Stars_Count:
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation platform used to sync orders across Shopify/Amazon/WooCommerce into ERPs, trigger 3PL webhooks, and automate low-stock alerts.
 
-- **[Odoo (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP uniting multichannel sales orders, automated stock reservation, barcode pick/pack/ship workflows, carrier label integrations, and RMA returns.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP featuring Sales Orders, Delivery Notes, multi-warehouse stock ledgers, serial/batch tracking, dropshipping, and B2B customer portals.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Open-source low-code platform used to build custom warehouse pick-and-pack dashboards, order management admin panels, and RMA return portals.
 
-- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   Modern, modular open-source commerce and order management engine featuring multi-warehouse inventory allocation, split fulfillments, exchanges, returns, and claim workflows.
 
-- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** [![GitHub stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
+- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** [![GitHub_Stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
   Open-source Laravel e-commerce and multi-channel order management platform supporting multi-inventory sources, split shipments, and B2B/marketplace workflows.
 
-- **[Budibase (`Budibase/budibase`)](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase (`Budibase/budibase`)](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Open-source low-code platform for building internal order approval workflows, inventory trackers, and fulfillment operations tools.
 
-- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** [![GitHub stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
+- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** [![GitHub_Stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
   High-performance open-source headless commerce platform built with Python and GraphQL supporting multi-channel orders, warehouse stock allocation, and webhook orchestration.
 
-- **[Spree Commerce (`spree/spree`)](https://github.com/spree/spree)** [![GitHub stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
+- **[Spree Commerce (`spree/spree`)](https://github.com/spree/spree)** [![GitHub_Stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
   Open-source Ruby on Rails headless commerce and order management platform with multi-location inventory, split shipments, and extensible fulfillment workflows.
 
-- **[Google OR-Tools (`google/or-tools`)](https://github.com/google/or-tools)** [![GitHub stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
+- **[Google OR-Tools (`google/or-tools`)](https://github.com/google/or-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
   Operations research optimization suite solving multi-warehouse order routing, wave picking, and container/box bin-packing.
 
-- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub_Stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
   Open-source inventory management system providing intuitive part tracking, bill of materials, sales order allocation, and barcode scanning.
 
-- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   All-in-one open-source ERP and CRM for SMBs covering customer sales orders, stock reservations, shipment tracking notes, partial deliveries, and invoicing.
 
-- **[Solidus (`solidusio/solidus`)](https://github.com/solidusio/solidus)** [![GitHub stars](https://img.shields.io/github/stars/solidusio/solidus?style=social&color=white)](https://github.com/solidusio/solidus/stargazers)  
+- **[Solidus (`solidusio/solidus`)](https://github.com/solidusio/solidus)** [![GitHub_Stars](https://img.shields.io/github/stars/solidusio/solidus?style=social&color=white)](https://github.com/solidusio/solidus/stargazers)  
   Open-source Ruby on Rails e-commerce and OMS platform designed for high-volume brands needing custom order state machines, split shipments, and returns.
 
-- **[Fleetbase (`fleetbase/fleetbase`)](https://github.com/fleetbase/fleetbase)** [![GitHub stars](https://img.shields.io/github/stars/fleetbase/fleetbase?style=social&color=white)](https://github.com/fleetbase/fleetbase/stargazers)  
+- **[Fleetbase (`fleetbase/fleetbase`)](https://github.com/fleetbase/fleetbase)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetbase/fleetbase?style=social&color=white)](https://github.com/fleetbase/fleetbase/stargazers)  
   Modular open-source logistics and fulfillment operating system providing order dispatch, last-mile route optimization, driver apps, and live tracking APIs.
 
-- **[Shopware (`shopware/shopware`)](https://github.com/shopware/shopware)** [![GitHub stars](https://img.shields.io/github/stars/shopware/shopware?style=social&color=white)](https://github.com/shopware/shopware/stargazers)  
+- **[Shopware (`shopware/shopware`)](https://github.com/shopware/shopware)** [![GitHub_Stars](https://img.shields.io/github/stars/shopware/shopware?style=social&color=white)](https://github.com/shopware/shopware/stargazers)  
   Open-source headless commerce platform with Rule Builder-driven order routing, warehouse stock management, and B2B order portals.
 
-- **[VROOM (`VROOM-Project/vroom`)](https://github.com/VROOM-Project/vroom)** [![GitHub stars](https://img.shields.io/github/stars/VROOM-Project/vroom?style=social&color=white)](https://github.com/VROOM-Project/vroom/stargazers)  
+- **[VROOM (`VROOM-Project/vroom`)](https://github.com/VROOM-Project/vroom)** [![GitHub_Stars](https://img.shields.io/github/stars/VROOM-Project/vroom?style=social&color=white)](https://github.com/VROOM-Project/vroom/stargazers)  
   High-speed C++ vehicle routing optimization engine powering local delivery fleets fulfilling daily sales orders.
 
-- **[Part-DB (`Part-DB/Part-DB-symfony`)](https://github.com/Part-DB/Part-DB-symfony)** [![GitHub stars](https://img.shields.io/github/stars/Part-DB/Part-DB-symfony?style=social&color=white)](https://github.com/Part-DB/Part-DB-symfony/stargazers)  
+- **[Part-DB (`Part-DB/Part-DB-symfony`)](https://github.com/Part-DB/Part-DB-symfony)** [![GitHub_Stars](https://img.shields.io/github/stars/Part-DB/Part-DB-symfony?style=social&color=white)](https://github.com/Part-DB/Part-DB-symfony/stargazers)  
   Open-source component and stock location management ideal for hardware, electronics, and light manufacturing assembly orders.
 
-- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
+- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
   Mature Apache top-level enterprise automation suite delivering a full-featured Order Management System (OMS), warehouse fulfillment, catalog management, and ERP accounting.
 
-- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub_Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
   Open-source supply chain, inventory, and order fulfillment system built for tracking stock movements, outbound requisitions, bin locations, and cold-chain lots.
 
-- **[Karrio (`karrioapi/karrio`)](https://github.com/karrioapi/karrio)** [![GitHub stars](https://img.shields.io/github/stars/karrioapi/karrio?style=social&color=white)](https://github.com/karrioapi/karrio/stargazers)  
+- **[Karrio (`karrioapi/karrio`)](https://github.com/karrioapi/karrio)** [![GitHub_Stars](https://img.shields.io/github/stars/karrioapi/karrio?style=social&color=white)](https://github.com/karrioapi/karrio/stargazers)  
   Leading open-source multi-carrier shipping API platform (Shippo/EasyPost/Veeqo alternative) offering unified rate shopping, label generation, manifests, and tracking webhooks across 40+ carriers.
 
-- **[FacturaScripts (`NeoRazorX/facturascripts`)](https://github.com/NeoRazorX/facturascripts)** [![GitHub stars](https://img.shields.io/github/stars/NeoRazorX/facturascripts?style=social&color=white)](https://github.com/NeoRazorX/facturascripts/stargazers)  
+- **[FacturaScripts (`NeoRazorX/facturascripts`)](https://github.com/NeoRazorX/facturascripts)** [![GitHub_Stars](https://img.shields.io/github/stars/NeoRazorX/facturascripts?style=social&color=white)](https://github.com/NeoRazorX/facturascripts/stargazers)  
   Fast PHP open-source ERP and order management application supporting sales orders (`pedidos`), delivery notes (`albaranes`), stock control, and invoicing.
 
-- **[Bots Open Source EDI Translator (`bots-edi/bots`)](https://github.com/bots-edi/bots)** [![GitHub stars](https://img.shields.io/github/stars/bots-edi/bots?style=social&color=white)](https://github.com/bots-edi/bots/stargazers)  
+- **[Bots Open Source EDI Translator (`bots-edi/bots`)](https://github.com/bots-edi/bots)** [![GitHub_Stars](https://img.shields.io/github/stars/bots-edi/bots?style=social&color=white)](https://github.com/bots-edi/bots/stargazers)  
   Open-source Electronic Data Interchange (EDI) translator automating B2B retail purchase orders (X12 850 / EDIFACT ORDERS), ASNs (856), and invoices (810).
 
 ## ⭐ Star History
@@ -133,3 +133,12 @@ If you found this curated list helpful, please consider:
 - 🍴 **Forking** and contributing new SaaS or open-source OMS projects
 - 📢 **Sharing** it with your team or community
 - ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Sales-Order-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Sales-Order-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Sales-Order-Management_growth.svg">
+  </picture>
+</a>
